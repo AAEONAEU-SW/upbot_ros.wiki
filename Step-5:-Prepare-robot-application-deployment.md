@@ -20,7 +20,7 @@
 `$ sudo wget -O root.ca.pem https://www.amazontrust.com/repository/AmazonRootCA1.pem`<br>
 last command download a file called **root.ca.pem**, you can check if this file is not empty by typing:<br>
 `$ cat root.ca.pem`
-7. Create a gcc_user on Erwhi robot, so open **terminal**:<br>
+7. Create a gcc_user on your UP Squared, so open **terminal**:<br>
 `$ sudo adduser --system ggc_user`<br>
 `$ sudo addgroup --system ggc_group`<br>
 `$ sudo usermod -a -G dialout ggc_user`<br>
@@ -34,7 +34,12 @@ and write:<br>
 `KERNEL=="ttyUSB[0-9]*",MODE="0666"`<br>
 `KERNEL=="ttyACM[0-9]*",MODE="0666"`<br>
 **save** and **close** nano (_CTRL+X_ and _Y+ENTER_)<br>
-9. **Reboot**:<br>
+9. Change **leds** permissions:<br>
+`$ sudo chmod 666 /sys/class/leds/upboard\:blue\:/brightness`<br>
+`$ sudo chmod 666 /sys/class/leds/upboard\:yellow\:/brightness`<br>
+`$ sudo chmod 666 /sys/class/leds/upboard\:green\:/brightness`<br>
+`$ sudo chmod 666 /sys/class/leds/upboard\:red\:/brightness`<br>
+10. **Reboot**:<br>
 `$ sudo reboot`
 
 # 3. Start Greengrass
