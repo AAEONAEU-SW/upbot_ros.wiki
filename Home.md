@@ -2,7 +2,7 @@ Welcome to the upbot_ros wiki!
 
 ---
 ROS:
-* [launch files](https://github.com/gbr1/upbot_ros/wiki/ROS-launchs)
+* [Launch files](https://github.com/gbr1/upbot_ros/wiki/ROS-launchs)
 
 AWS RoboMaker:
 
