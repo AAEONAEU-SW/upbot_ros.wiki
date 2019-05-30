@@ -54,8 +54,3 @@ Then paste in **JSON** tab.<br>
 }
 ```
 and press **Update Trust Policy**<br>
-
-8. Next step
-
-Now you are ready to create your robot in RoboMaker.<br>
-TODO
