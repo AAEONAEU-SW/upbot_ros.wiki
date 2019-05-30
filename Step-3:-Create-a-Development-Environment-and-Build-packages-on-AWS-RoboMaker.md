@@ -14,7 +14,7 @@
 2. You need to create a **ROS workspace** so in terminal tab type:<br>
     `$ mkdir -p upbot_ws/src`<br>
 3. Now you need to **install dependencies for Intel Realsense D435 ROS package**.  Follow [this](https://github.com/IntelRealSense/librealsense/blob/master/doc/distribution_linux.md#installing-the-packages) guide referencing Ubuntu 16.04 and install all packages.
-4. You need to install MRAA, too.  Just type:<br>
+4. You need to install **MRAA**, too.  Just type:<br>
     `$ sudo add-apt-repository ppa:mraa/mraa`<br>
     `$ sudo apt-get update`<br>
     `$ sudo apt-get install mraa-tools mraa-examples libmraa1 libmraa-dev libupm-dev libupm1 upm-examples`<br>
