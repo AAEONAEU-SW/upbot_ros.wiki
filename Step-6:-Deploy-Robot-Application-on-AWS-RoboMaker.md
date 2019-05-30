@@ -21,11 +21,15 @@ and in **launch file**:<br>
 On UP Squared open a new terminal tab.<br>
 Type:<br>
 `$ rviz`<br>
-RViz will open.  Add **Robot Model** and set frame as **odom**.<br>
+RViz will open.  Add **Robot Model** and set **Fixed Frame** as **odom**.<br>
+<br>
 You will watch something like this:<br>
-![rviz screen]()<br>
+![rviz screen](https://user-images.githubusercontent.com/9216366/58652657-5cbd3880-8314-11e9-9cf5-9002bbed4159.png)<br>
+<br>
 Open a new terminal and type:<br>
 `$ rosrun rqt_robot_steering rqt_robot_steering`<br>
 Last command will open a new window with 2 cursors that allow you to move the robot.<br>
+<br>
+![robot_steering](https://user-images.githubusercontent.com/9216366/58652704-765e8000-8314-11e9-8eae-bfe49152877e.png)
 <br>
 <br> 
