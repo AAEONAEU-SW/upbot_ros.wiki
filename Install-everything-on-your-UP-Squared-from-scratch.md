@@ -50,6 +50,7 @@ Open terminal and type:<br>
 `$ git clone https://github.com/gbr1/ros_openvino.git`<br>
 `$ cd ..`<br>
 `$ catkin_make`<br>
+`$ catkin_make install`<br>
 With Realsense connected:<br>
 `$ roslaunch ros_openvino myriad_demo_realsense.launch`<br>
 
@@ -59,6 +60,7 @@ Open terminal and type:<br>
 `$ git clone https://github.com/gbr1/upboard_ros.git`<br>
 `$ cd ..`<br>
 `$ catkin_make`<br>
+`$ catkin_make install`<br>
 `$ roslaunch upboard_ros led_test.launch`<br>
 <br>
 <br>
