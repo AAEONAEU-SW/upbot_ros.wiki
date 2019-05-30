@@ -15,6 +15,11 @@ Then:<br>
 `$ source ~/.bashrc`<br>
 
 ## 5. Install Realsense SDK
+Open terminal and type:<br>
+`$ sudo apt-get install linux-headers-4.15.0-37-generic`<br>
+`$ sudo ln -s /usr/src/linux-headers-4.15.0-37-generic/ /lib/modules/4.15.0-37-generic/build`<br>
+Then follow steps in this guide: [official Intel Realsense guide](https://github.com/IntelRealSense/librealsense/blob/master/doc/distribution_linux.md#installing-the-packages)
+
 ## 6. Test Realsense with ROS
 ## 7. Install OpenVINO
 ## 8. Test OpenVINO with ROS
