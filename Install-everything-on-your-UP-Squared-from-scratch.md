@@ -21,5 +21,29 @@ Open terminal and type:<br>
 Then follow steps in this guide: [official Intel Realsense guide](https://github.com/IntelRealSense/librealsense/blob/master/doc/distribution_linux.md#installing-the-packages)
 
 ## 6. Test Realsense with ROS
+Open terminal and type:<br>
+`$ cd ~/catkin_ws/src/`<br>
+`$ git clone https://github.com/intel-ros/realsense.git`<br>
+`$ cd ..`<br>
+`$ catkin_make -DCATKIN_ENABLE_TESTING=False -DCMAKE_BUILD_TYPE=Release`<br>
+`$ catkin_make install`<br>
+Test typing:<br>
+`roslaunch realsense2_camera rs_camera.launch`<br>
+
 ## 7. Install OpenVINO
+Follow this page to install OpenVINO: [NCS2 get started](https://software.intel.com/en-us/articles/get-started-with-neural-compute-stick)<br>
+**NOTE:** install OpenVINO in `/opt/intel`<br>
+Then type in terminal:<br>
+`$ echo "source /opt/intel/openvino/bin/setupvars.sh" >> ~/.bashrc`<br>
+`$ source ~/.bashrc`
+
 ## 8. Test OpenVINO with ROS
+Open terminal and type:<br>
+`$ cd ~/catkin_ws/src`<br>
+`$ git clone https://github.com/gbr1/ros_openvino.git`<br>
+`$ cd ..`<br>
+`$ catkin_make`<br>
+With Realsense connected:<br>
+`$ roslaunch ros_openvino roslaunch ros_openvino myriad_demo_realsense.launch`<br>
+<br>
+<br>
