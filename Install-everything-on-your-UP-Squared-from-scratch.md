@@ -28,7 +28,7 @@ Open terminal and type:<br>
 `$ catkin_make -DCATKIN_ENABLE_TESTING=False -DCMAKE_BUILD_TYPE=Release`<br>
 `$ catkin_make install`<br>
 Test typing:<br>
-`roslaunch realsense2_camera rs_camera.launch`<br>
+`$ roslaunch realsense2_camera rs_camera.launch`<br>
 
 ## 7. Install OpenVINO
 Follow this page to install OpenVINO: [NCS2 get started](https://software.intel.com/en-us/articles/get-started-with-neural-compute-stick)<br>
