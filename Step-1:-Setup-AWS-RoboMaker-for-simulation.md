@@ -106,7 +106,5 @@ and paste in **JSON** tab<br>
   ]
 }
 ```
-
-# 4. Next step
-Your AWS account has all you need to work with simulations and UPbot package.<br>
-In next step you will guided to setup your AWS to be able to deploy application.
+<br>
+<br>
