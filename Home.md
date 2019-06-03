@@ -1,4 +1,5 @@
 Welcome to the upbot_ros wiki!
+<<<<<<< HEAD
 
 ---
 ROS:
@@ -17,3 +18,5 @@ AWS RoboMaker:
 Extra:
 
 * [Setup UP Squared from scratch](https://github.com/gbr1/upbot_ros/wiki/Install-everything-on-your-UP-Squared-from-scratch)
+=======
+>>>>>>> Initial Home page
