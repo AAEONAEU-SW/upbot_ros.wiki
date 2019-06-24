@@ -41,6 +41,7 @@
     `$ git clone https://github.com/gbr1/sengi_ros.git`<br>
     `$ git clone https://github.com/gbr1/bosch_imu_driver.git`<br>
     `$ git clone https://github.com/intel-ros/realsense.git`<br>
+    `$ git clone https://github.com/pal-robotics/ddynamic_reconfigure.git`<br>
 
 # 4. Build UPbot workspace
 1. **update** ros dependencies typing:<br>
